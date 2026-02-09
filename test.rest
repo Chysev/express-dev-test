@@ -1,0 +1,11 @@
+POST http://localhost:5000/api/v1/users/createUser
+Content-Type: application/json
+
+{
+    "name": "John Doe",
+    "email": "Johnlayda92@gmail.com"
+}
+
+
+###
+GET http://localhost:5000/api/v1/users/getAllUsers
